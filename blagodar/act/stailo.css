@@ -1,0 +1,168 @@
+
+body, body * {
+    background-color: #ffffff;
+    font-family: 'Arial', 'Helvetica', sans-serif !important;
+    font-size: 10.65px !important;
+    color: #000000 !important;
+    line-height: 14px !important;
+}
+
+.table-container,.table-container th,
+.table-container td {
+  border-bottom: none !important;;
+}
+
+.table-container, .table-container-end {
+    width: 269.0mm; /* Ширина таблицы */
+    table-layout: fixed;
+
+    max-width: 1200px ; /* Максимальная ширина */
+    border-collapse: collapse; /* Объединение границ */
+    border: 2.5px solid #000000; /* Границы */
+    
+    word-wrap: break-word; /* Перенос длинных слов */
+    overflow-wrap: break-word;
+}
+
+.table-container th,
+.table-container td,
+.table-container-end th,
+.table-container-end td {
+    padding: 2px 4px !important; /* Добавьте небольшие отступы */
+    color: rgb(0, 0, 0); 
+    border: 2.5px solid #000000;
+}
+
+
+.table-container .lin-num td,
+.table-container-end .lin-num td {
+    text-align: center !important;
+}
+
+.cell-1 p, .cell-2 p, .cell-3 p, .cell-5 {
+    color: #000000 !important;
+    margin: 0; 
+}
+.cell-1 {
+    text-align: center;
+    vertical-align: middle;
+}
+
+.cell-2, .cell-3,.cell-5 {text-align: left ;}
+
+.cell-4 p, .text-vertical {
+    writing-mode: vertical-lr;
+    transform: rotate(180deg);
+    margin: 0 auto; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+}
+
+.cell-6,.cell-7,.cell-8 {text-align: center;}
+
+
+.text-capital{
+    font-size: 15px !important;
+    color: #000000 !important;
+    margin: 0;
+    padding: 8px;    
+
+}
+
+
+.text-metod{
+    font-size: 10px !important;
+    color: #000000 !important;
+    line-height: 4px !important;
+}
+
+.text-LSR, .text-LSR-text, .text-metodLEFT{
+    font-size: 10px !important;
+    color: #000000 !important;
+    margin: 0px;
+}
+
+.text-LSR-text{
+    font-weight: normal !important; 
+    text-align: left;   
+
+}
+
+.text-metodLEFT{
+    line-height: 5px !important;   
+    padding: 4px;
+    text-align: right
+}
+
+
+
+.col-1 { width: 29.57mm; } /* было 30.2 */
+.col-2 { width: 54.83mm; } /* было 57.5 */
+.col-3 { width: 53.17mm; } /* было 55.8 */   
+.col-4 { width: 8.25mm; }  /* было 8.0 */
+.col-5 { width: 57.43mm; } /* было 60.3 */
+.col-6 { width: 20.56mm; } /* было 20.8 */
+.col-7 { width: 21.73mm; } /* было 21.6 */ 
+.col-8 { width: 23.26mm; } /* было 23.4 */
+
+.col-fand1 { width: 134.57mm;}
+.col-fand2 { width: 131.23mm;}
+
+
+
+@media print {
+  @page {
+    size: A4 landscape;
+    margin-top: 1.648cm;
+    margin-right: 0cm;
+    margin-bottom: 0cm;
+    margin-left: 0.55cm;
+  }
+
+  body {
+    font-family: "Times New Roman", serif;
+    font-size: 12pt;
+    line-height: 1.4;
+  }
+
+  thead {
+    display: table-header-group;
+  }
+
+  tfoot {
+    display: table-footer-group;
+  }
+
+  .print-table {
+    width: 100%;
+    border-collapse: collapse;
+    page-break-inside: auto;
+  }
+
+  .print-table thead {
+    display: table-header-group;
+  }
+
+  .print-table tr {
+    page-break-inside: avoid;
+    page-break-after: auto;
+  }
+
+  .print-table th {
+    background-color: #f2f2f2;
+    font-weight: bold;
+  }
+
+  tr {
+    page-break-inside: avoid;
+  }
+
+  td, th {
+    page-break-inside: avoid;
+  }
+
+  .table-container tr {
+    box-shadow: 0 2px 0 0 #000;
+  }
+}
